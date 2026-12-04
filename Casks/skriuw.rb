@@ -7,8 +7,8 @@
 cask "skriuw" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.56.3"
-  sha256 arm: "37bdffd853a119867500a560690ec3ae10c878666e393438097e59cf0b8e711b", intel: "b5258fdbdc5d5c1e51693beb206d11f1a638fcc3128e392b237328a561e3efea"
+  version "0.56.4"
+  sha256 arm: "adfaf8c891364d12170cb7be684cc1ce6a2657c7a4ff371533acea5a3edd58cb", intel: "8f819f816322804ea57656594abcd5f5c5c3b54842db38d773ad0717608d8d45"
 
   url "https://github.com/remcostoeten/skriuw/releases/download/v2-v#{version}/Skriuw_#{version}_#{arch}.dmg"
   name "Skriuw"
